@@ -1,0 +1,6 @@
+{
+  "name": "Venite University",
+  "description": "The official website of Venite University, a private institution of higher learning in Iloro-Ekiti, Ekiti State, Nigeria, committed to raising self-reliant, innovative graduates with strong character and global competitiveness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
